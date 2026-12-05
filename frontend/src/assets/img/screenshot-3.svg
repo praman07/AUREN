@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="rad3" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#0e172a"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </radialGradient>
+    <filter id="glow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="20" flood-color="#0052D9" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#rad3)"/>
+  <circle cx="200" cy="500" r="160" fill="#0052D9" opacity="0.08"/>
+
+  <text x="64" y="80" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#f8fafc">Autonomous Crawl4AI Intelligence</text>
+  <text x="64" y="110" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" fill="#60a5fa">Local headless browser crawling, markdown extraction and web intelligence mesh</text>
+
+  <g filter="url(#glow3)">
+    <rect x="64" y="140" width="672" height="410" rx="16" fill="rgba(15, 23, 42, 0.75)" stroke="rgba(255, 255, 255, 0.12)" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(94, 210)">
+    <rect width="170" height="220" rx="12" fill="rgba(30, 41, 59, 0.6)" stroke="rgba(255, 255, 255, 0.08)"/>
+    <text x="85" y="32" font-family="sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="middle">Web Targets</text>
+    <line x1="20" y1="50" x2="150" y2="50" stroke="rgba(255, 255, 255, 0.1)"/>
+    <rect x="15" y="70" width="140" height="30" rx="6" fill="rgba(0, 82, 217, 0.15)"/><text x="85" y="90" font-family="sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">https://target.com</text>
+    <rect x="15" y="115" width="140" height="30" rx="6" fill="rgba(0, 82, 217, 0.15)"/><text x="85" y="135" font-family="sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">SPAs &amp; React Apps</text>
+    <rect x="15" y="160" width="140" height="30" rx="6" fill="rgba(0, 82, 217, 0.15)"/><text x="85" y="180" font-family="sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">Dynamic JS Views</text>
+  </g>
+
+  <path d="M280 320 H330" stroke="#38bdf8" stroke-width="3" stroke-dasharray="4 4"/>
+
+  <g transform="translate(345, 190)">
+    <rect width="200" height="260" rx="12" fill="rgba(0, 82, 217, 0.2)" stroke="#0052D9" stroke-width="1.5"/>
+    <text x="100" y="35" font-family="sans-serif" font-size="15" font-weight="700" fill="#93c5fd" text-anchor="middle">Crawl4AI Core (Local)</text>
+    <line x1="20" y1="55" x2="180" y2="55" stroke="rgba(255, 255, 255, 0.1)"/>
+    <text x="100" y="90" font-family="sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Headless Chromium Engine</text>
+    <text x="100" y="125" font-family="sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Smart DOM Pruning</text>
+    <text x="100" y="160" font-family="sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Anti-Bot Resilience</text>
+    <rect x="25" y="190" width="150" height="36" rx="6" fill="#0052D9"/><text x="100" y="213" font-family="sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">Fast Zero-Cost Runs</text>
+  </g>
+
+  <path d="M560 320 H600" stroke="#38bdf8" stroke-width="3" stroke-dasharray="4 4"/>
+
+  <g transform="translate(615, 210)">
+    <rect width="100" height="220" rx="12" fill="rgba(30, 41, 59, 0.6)" stroke="rgba(255, 255, 255, 0.08)"/>
+    <text x="50" y="32" font-family="sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="middle">Output</text>
+    <line x1="15" y1="50" x2="85" y2="50" stroke="rgba(255, 255, 255, 0.1)"/>
+    <rect x="10" y="70" width="80" height="30" rx="6" fill="rgba(0, 82, 217, 0.2)"/><text x="50" y="90" font-family="sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">Markdown</text>
+    <rect x="10" y="115" width="80" height="30" rx="6" fill="rgba(0, 82, 217, 0.2)"/><text x="50" y="135" font-family="sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">JSON Data</text>
+    <rect x="10" y="160" width="80" height="30" rx="6" fill="rgba(0, 82, 217, 0.2)"/><text x="50" y="180" font-family="sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">Agent Feed</text>
+  </g>
+</svg>
