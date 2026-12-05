@@ -1,0 +1,54 @@
+{
+  "providers": {
+    "nvidia": {
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "api_key": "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",
+      "models": [
+        {
+          "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "name": "NVIDIA Nemotron 3.5 Lightning (30B)",
+          "type": "KnowledgeQA",
+          "reasoning": true,
+          "context_window": 131072,
+          "max_output_tokens": 4096,
+          "compat": {
+            "thinking_format": "chat-template-kwargs"
+          }
+        },
+        {
+          "id": "nvidia/nemotron-3.5-embed-1b",
+          "name": "NVIDIA Nemotron 3.5 Embed (1B)",
+          "type": "Embedding",
+          "dimension": 2048
+        },
+        {
+          "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "name": "NVIDIA Nemotron 3.5 Super VL (120B)",
+          "type": "VLLM",
+          "input": ["text", "image"]
+        }
+      ]
+    },
+    "openai": {
+      "base_url": "https://api.openai.com/v1"
+    },
+    "anthropic": {
+      "base_url": "https://api.anthropic.com/v1"
+    },
+    "gemini": {
+      "base_url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    "deepseek": {
+      "base_url": "https://api.deepseek.com/v1"
+    },
+    "openrouter": {
+      "base_url": "https://openrouter.ai/api/v1"
+    },
+    "cohere": {
+      "base_url": "https://api.cohere.com/v1"
+    },
+    "generic": {
+      "requires_auth": false
+    }
+  }
+}
