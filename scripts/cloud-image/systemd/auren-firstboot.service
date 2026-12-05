@@ -1,0 +1,17 @@
+[Unit]
+Description=AUREN first-boot initialization (runs once)
+After=docker.service network-online.target
+Requires=docker.service
+Wants=network-online.target
+Before=auren.service
+ConditionPathExists=/usr/local/sbin/auren-firstboot.sh
+ConditionPathExists=!/opt/AUREN/.firstboot.done
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/auren-firstboot.sh
+RemainAfterExit=no
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target
