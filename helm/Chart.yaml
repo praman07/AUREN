@@ -1,0 +1,26 @@
+apiVersion: v2
+name: auren
+description: |
+  AUREN - AI-powered Knowledge RAG Platform for building intelligent knowledge bases
+  with document parsing, vector search, and LLM integration.
+type: application
+version: 0.1.1
+appVersion: "v0.9.1"
+kubeVersion: ">=1.25.0-0"
+home: https://github.com/Tencent/AUREN
+icon: https://raw.githubusercontent.com/Tencent/AUREN/main/docs/images/logo.png
+sources:
+  - https://github.com/Tencent/AUREN
+keywords:
+  - ai
+  - rag
+  - knowledge-base
+  - llm
+  - document-parsing
+  - vector-search
+  - chatbot
+maintainers:
+  - name: AUREN Community
+    url: https://github.com/Tencent/AUREN
+annotations:
+  artifacthub.io/license: MIT
