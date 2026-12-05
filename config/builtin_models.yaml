@@ -1,0 +1,204 @@
+builtin_models:
+- id: nvidia-nemotron-3-5
+  name: nvidia/nemotron-3.5-lightning-30b-a3b
+  type: KnowledgeQA
+  source: remote
+  is_default: true
+  parameters:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: ${NVIDIA_API_KEY}
+    provider: nvidia
+    context_window: 131072
+- id: nvidia-embedding-nemotron
+  name: nvidia/nemotron-3.5-embed-1b
+  type: Embedding
+  source: remote
+  is_default: true
+  parameters:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: ${NVIDIA_API_KEY}
+    provider: nvidia
+    embedding_parameters:
+      dimension: 2048
+      truncate_prompt_tokens: 0
+- id: nvidia-vllm-nemotron
+  name: nvidia/nemotron-3.5-super-vl-120b-a12b
+  type: VLLM
+  source: remote
+  is_default: true
+  parameters:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: ${NVIDIA_API_KEY}
+    provider: nvidia
+- id: nvidia-rerank-qa
+  name: nvidia/rerank-qa-mistral-4b
+  type: Rerank
+  source: remote
+  is_default: true
+  parameters:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: ${NVIDIA_API_KEY}
+    provider: nvidia
+- id: nvidia-mistral-large
+  name: mistralai/mistral-large-4-1t-a52b
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: ${NVIDIA_API_KEY}
+    provider: nvidia
+    context_window: 128000
+- id: nvidia-glm-5-3-flash
+  name: z-ai/glm-5.3-flash
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: ${NVIDIA_API_KEY}
+    provider: nvidia
+    context_window: 131072
+- id: nvidia-kimi-k3-1
+  name: moonshotai/kimi-k3.1-pro
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: ${NVIDIA_API_KEY}
+    provider: nvidia
+    context_window: 262144
+- id: nvidia-embedding-arctic
+  name: snowflake/arctic-embed-l
+  type: Embedding
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: ${NVIDIA_API_KEY}
+    provider: nvidia
+    embedding_parameters:
+      dimension: 1024
+      truncate_prompt_tokens: 0
+- id: openai-gpt-4o
+  name: gpt-4o
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://api.openai.com/v1
+    api_key: ${OPENAI_API_KEY}
+    provider: openai
+    context_window: 128000
+- id: openai-gpt-4o-mini
+  name: gpt-4o-mini
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://api.openai.com/v1
+    api_key: ${OPENAI_API_KEY}
+    provider: openai
+    context_window: 128000
+- id: openai-embedding-3-small
+  name: text-embedding-3-small
+  type: Embedding
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://api.openai.com/v1
+    api_key: ${OPENAI_API_KEY}
+    provider: openai
+    embedding_parameters:
+      dimension: 1536
+- id: anthropic-claude-3-7-sonnet
+  name: claude-3-7-sonnet-20250219
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://api.anthropic.com/v1
+    api_key: ${ANTHROPIC_API_KEY}
+    provider: anthropic
+    context_window: 200000
+- id: anthropic-claude-3-5-haiku
+  name: claude-3-5-haiku-20241022
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://api.anthropic.com/v1
+    api_key: ${ANTHROPIC_API_KEY}
+    provider: anthropic
+    context_window: 200000
+- id: gemini-2-5-pro
+  name: gemini-2.5-pro
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://generativelanguage.googleapis.com/v1beta
+    api_key: ${GEMINI_API_KEY}
+    provider: gemini
+    context_window: 1000000
+- id: gemini-2-5-flash
+  name: gemini-2.5-flash
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://generativelanguage.googleapis.com/v1beta
+    api_key: ${GEMINI_API_KEY}
+    provider: gemini
+    context_window: 1000000
+- id: deepseek-chat-v3
+  name: deepseek-chat
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://api.deepseek.com/v1
+    api_key: ${DEEPSEEK_API_KEY}
+    provider: deepseek
+    context_window: 64000
+- id: deepseek-reasoner-r1
+  name: deepseek-reasoner
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://api.deepseek.com/v1
+    api_key: ${DEEPSEEK_API_KEY}
+    provider: deepseek
+    context_window: 64000
+- id: openrouter-llama-3-3-70b
+  name: meta-llama/llama-3.3-70b-instruct
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://openrouter.ai/api/v1
+    api_key: ${OPENROUTER_API_KEY}
+    provider: openrouter
+    context_window: 131072
+- id: cohere-command-r-plus
+  name: command-r-plus
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://api.cohere.com/v1
+    api_key: ${COHERE_API_KEY}
+    provider: cohere
+    context_window: 128000
+- id: siliconflow-qwen2-5-72b
+  name: Qwen/Qwen2.5-72B-Instruct
+  type: KnowledgeQA
+  source: remote
+  is_default: false
+  parameters:
+    base_url: https://api.siliconflow.cn/v1
+    api_key: ${SILICONFLOW_API_KEY}
+    provider: siliconflow
+    context_window: 32768
