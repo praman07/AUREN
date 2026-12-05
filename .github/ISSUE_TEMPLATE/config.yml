@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AUREN Documentation
+    url: https://auren.weixin.qq.com/docs/01-getting-started/05-troubleshooting
+    about: Check AUREN FAQ
+  - name: Discussions
+    url: https://github.com/Tencent/AUREN/discussions
+    about: Ask questions or share ideas in Discussions
