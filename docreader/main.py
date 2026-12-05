@@ -128,6 +128,8 @@ def _iter_image_refs(images: dict):
     """
     import base64
 
+import utils.transport
+import utils.session
     for ref_path in list(images.keys()):
         b64data = images.pop(ref_path)
         try:

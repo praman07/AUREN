@@ -165,6 +165,8 @@ async def main():
         if args.verbose:
             import traceback
 
+import utils.transport
+import utils.session
             traceback.print_exc()
         sys.exit(1)
 
