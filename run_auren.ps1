@@ -17,12 +17,9 @@ Write-Host "AUREN is LIVE and running!" -ForegroundColor Green
 Write-Host "Web Application: http://localhost" -ForegroundColor Green
 Write-Host "API Backend:     http://localhost:8088" -ForegroundColor Green
 Write-Host ""
-Write-Host "Default Logins:" -ForegroundColor White
-Write-Host "  Owner:       pramanbhogal13@gmail.com / AurenAdmin2026!" -ForegroundColor White
-Write-Host "  Admin:       admin@auren.ai           / AurenAdmin2026!" -ForegroundColor White
-Write-Host "  Architect:   architect@auren.ai       / AurenArchitect2026!" -ForegroundColor White
-Write-Host "  Analyst:     analyst@auren.ai         / AurenAnalyst2026!" -ForegroundColor White
-Write-Host "  Auditor:     auditor@auren.ai         / AurenAuditor2026!" -ForegroundColor White
+Write-Host "Credentials:" -ForegroundColor White
+Write-Host "Use the credentials provisioned in your deployment secret manager." -ForegroundColor White
+Write-Host "Do not store default passwords in this launcher or source control." -ForegroundColor White
 Write-Host "===============================================================" -ForegroundColor Green
 Write-Host ""
 Write-Host "Opening browser to http://localhost/login ..." -ForegroundColor Cyan
